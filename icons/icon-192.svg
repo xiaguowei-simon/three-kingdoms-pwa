@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#221C17"/>
+      <stop offset="100%" stop-color="#110E0C"/>
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E4BF75"/>
+      <stop offset="50%" stop-color="#C89D54"/>
+      <stop offset="100%" stop-color="#8A642B"/>
+    </linearGradient>
+    <linearGradient id="cinnabar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C9453B"/>
+      <stop offset="100%" stop-color="#8E2820"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <rect x="26" y="26" width="460" height="460" rx="86" fill="none" stroke="url(#bronze)" stroke-width="6" opacity="0.7"/>
+  <rect x="44" y="44" width="424" height="424" rx="70" fill="none" stroke="url(#bronze)" stroke-width="2" opacity="0.35"/>
+  <!-- Outer bronze octagon seal -->
+  <polygon points="256,74 384,128 438,256 384,384 256,438 128,384 74,256 128,128" fill="none" stroke="url(#bronze)" stroke-width="4" opacity="0.5"/>
+  <!-- Cinnabar seal stamp -->
+  <rect x="136" y="136" width="240" height="240" rx="28" fill="url(#cinnabar)" stroke="url(#bronze)" stroke-width="5"/>
+  <rect x="150" y="150" width="212" height="212" rx="20" fill="none" stroke="#F1E9D8" stroke-width="2" opacity="0.45"/>
+  <!-- Classical calligraphy character 殺 / 鹿 emblem -->
+  <text x="256" y="294" text-anchor="middle" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="148" font-weight="700" fill="#F1E9D8">殺</text>
+  <!-- Subtle corner ornaments -->
+  <circle cx="96" cy="96" r="8" fill="url(#bronze)" opacity="0.65"/>
+  <circle cx="416" cy="96" r="8" fill="url(#bronze)" opacity="0.65"/>
+  <circle cx="96" cy="416" r="8" fill="url(#bronze)" opacity="0.65"/>
+  <circle cx="416" cy="416" r="8" fill="url(#bronze)" opacity="0.65"/>
+</svg>
